@@ -1,0 +1,149 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "The Shamrock",
+      "tagline": "A Modern Chapter in Irish Tradition",
+      "tone": "Warm, Sophisticated, Authentic, Convivial, Late-Night Luxury",
+      "target_audience": "Bern Locals, Expats, Tourists, Whisky & Guinness Aficionados",
+      "design_archetype": "Modern Luxury Pub (Dark Mode)"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Playfair Display, serif",
+        "body": "Manrope, sans-serif",
+        "accent": "Cinzel, serif"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+        "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "body": "text-base md:text-lg leading-relaxed",
+        "caption": "text-sm tracking-widest uppercase opacity-80"
+      },
+      "weights": {
+        "headings": "700",
+        "body": "400",
+        "bold": "600"
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#050a09",
+          "paper": "#0b1412",
+          "overlay": "rgba(5, 10, 9, 0.8)"
+        },
+        "primary": {
+          "main": "#1B4D3E",
+          "light": "#2C6E5A",
+          "dark": "#0D2E24",
+          "contrast": "#E8E6D9"
+        },
+        "secondary": {
+          "main": "#D4AF37",
+          "light": "#E5C568",
+          "dark": "#997B20",
+          "contrast": "#050a09"
+        },
+        "text": {
+          "primary": "#E8E6D9",
+          "secondary": "#A3A3A3",
+          "muted": "#525252",
+          "accent": "#D4AF37"
+        },
+        "status": {
+          "success": "#10B981",
+          "error": "#EF4444",
+          "warning": "#F59E0B"
+        }
+      },
+      "gradients": {
+        "gold_shine": "linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%)",
+        "dark_fade": "linear-gradient(to bottom, transparent, #050a09)"
+      }
+    },
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "section_padding": "py-20 md:py-32",
+      "grid_gap": "gap-8 md:gap-12"
+    },
+    "visual_enhancers": {
+      "radius": "rounded-sm",
+      "shadows": {
+        "card": "0 10px 30px -10px rgba(0,0,0,0.5)",
+        "glow": "0 0 20px rgba(212, 175, 55, 0.15)"
+      },
+      "borders": {
+        "subtle": "border border-white/5",
+        "gold": "border border-[#D4AF37]/30"
+      },
+      "effects": {
+        "glass": "bg-black/40 backdrop-blur-md border border-white/5",
+        "noise": "url('/noise.png')" 
+      }
+    }
+  },
+  "components": {
+    "Button": {
+      "variants": {
+        "primary": "bg-[#D4AF37] text-[#050a09] hover:bg-[#E5C568] font-bold px-8 py-3 rounded-sm transition-all duration-300 shadow-[0_0_15px_rgba(212,175,55,0.2)] hover:shadow-[0_0_25px_rgba(212,175,55,0.4)]",
+        "outline": "border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#050a09] px-8 py-3 rounded-sm transition-all duration-300 font-medium",
+        "ghost": "text-[#E8E6D9] hover:text-[#D4AF37] transition-colors"
+      }
+    },
+    "Card": {
+      "base": "bg-[#0b1412] border border-white/5 rounded-sm overflow-hidden hover:border-[#D4AF37]/30 transition-all duration-500 group relative",
+      "menu_item": "flex justify-between items-start border-b border-white/5 pb-4 mb-4 hover:border-[#D4AF37]/30 transition-colors"
+    },
+    "Input": {
+      "base": "bg-black/20 border border-white/10 text-[#E8E6D9] placeholder:text-white/20 focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37] rounded-sm h-12 px-4 transition-all"
+    }
+  },
+  "layout_strategy": {
+    "home_page": {
+      "hero": "Full-screen layout using 'Beer glasses on tray' image with heavy overlay. Centered massive typography. Gold accents.",
+      "about": "Asymmetrical 2-column layout. Left: Typography + 'Read More'. Right: 'Pub interior' image overlapping slightly.",
+      "gallery": "Bento grid (Mode A) using the 4 provided asset URLs. Mix of spans.",
+      "location": "Dark map integration (custom styles) + Opening Hours in a glass card."
+    },
+    "reservation_page": {
+      "structure": "Split screen. Left: Booking Form (Date, Time, Guests, Details). Right: 'Bar counter' image with text overlay 'Your Table Awaits'.",
+      "features": "Real-time validation, Confirmation email trigger via Resend."
+    },
+    "menu_page": {
+      "structure": "Tabs for 'Food' and 'Drinks'.",
+      "style": "Restaurant-style layout. Categories (Starters, Mains, Burgers).",
+      "images": "Use fetched food images for category headers or specific highlight items."
+    }
+  },
+  "assets": {
+    "provided_urls": {
+      "beer_tray": "https://customer-assets.emergentagent.com/job_35f581b7-c0c0-4500-8d03-2f1ebfa0c512/artifacts/qs54puiz_IMG_2454.heic",
+      "bar_counter": "https://customer-assets.emergentagent.com/job_35f581b7-c0c0-4500-8d03-2f1ebfa0c512/artifacts/34f2hhdn_IMG_2349.heic",
+      "interior": "https://customer-assets.emergentagent.com/job_35f581b7-c0c0-4500-8d03-2f1ebfa0c512/artifacts/5b7e2ri4_IMG_2174.heic",
+      "taps_closeup": "https://customer-assets.emergentagent.com/job_35f581b7-c0c0-4500-8d03-2f1ebfa0c512/artifacts/oxrr7pam_B6EDE2C5-72F3-4451-8901-19945C8107AD.jpeg"
+    },
+    "fetched_food_urls": {
+      "fish_chips": "https://images.pexels.com/photos/5894001/pexels-photo-5894001.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "burger": "https://images.unsplash.com/photo-1605210014512-0b56f31359ce?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxhcnRpc2FuJTIwYmVlZiUyMGJ1cmdlciUyMHB1YiUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTk3NjI5Nnww&ixlib=rb-4.1.0&q=85",
+      "loaded_fries": "https://images.unsplash.com/photo-1568226189293-77924f3f10c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxsb2FkZWQlMjBmcmllcyUyMGNoZWVzZSUyMGJhY29uJTIwcHVifGVufDB8fHx8MTc3MTk3NjI5Nnww&ixlib=rb-4.1.0&q=85",
+      "nachos": "https://images.pexels.com/photos/12557551/pexels-photo-12557551.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  },
+  "instructions_to_main_agent": [
+    "INSTALL FONTS: Use Google Fonts for 'Playfair Display' and 'Manrope'. Add them to index.html or import in CSS.",
+    "THEME SETUP: Force Dark Mode by default. The design does not support Light Mode effectively (it loses the 'pub' vibe).",
+    "NAVIGATION: Create a sticky navbar that blurs the content behind it. Use the 'Gold' color for the active link.",
+    "IMAGES: The provided HEIC images might need conversion or might not display in some browsers. If they fail, suggest using a placeholder or ensure the frontend build process handles HEIC (rare). **Actually, standard <img> tags usually don't support HEIC.** The Agent should ideally use a library or just try; if it fails, use the 'beer taps' jpeg or fetched images as fallbacks. *Correction*: Modern browsers have poor HEIC support. The Agent should be aware. **STRATEGY**: If HEIC fails, prioritize the JPEG 'taps_closeup' and the fetched food images.",
+    "RESERVATION: Use Shadcn 'Calendar' and 'Popover' for the date picker. Use 'Form' for validation.",
+    "MENU: Display prices clearly (e.g., '12.90 CHF'). Align prices to the right.",
+    "FOOTER: Include 'Bern, Switzerland' and a 'Contact Us' mailto link."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds, use solid dark colors with subtle noise or texture if possible.",
+    "Use 2-3x more spacing than typical designs (e.g., py-24 for sections).",
+    "All interactive elements must have a hover state that changes color or scale.",
+    "Ensure text contrast is high (Cream on Dark Green/Black).",
+    "Add data-testid to all interactive elements."
+  ]
+}

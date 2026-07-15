@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 160 33% 3%;
+    --foreground: 45 15% 90%;
+    --card: 160 15% 5%;
+    --card-foreground: 45 15% 90%;
+    --popover: 160 15% 5%;
+    --popover-foreground: 45 15% 90%;
+    --primary: 43 65% 53%;
+    --primary-foreground: 160 33% 3%;
+    --secondary: 160 43% 20%;
+    --secondary-foreground: 45 15% 90%;
+    --muted: 160 15% 15%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 43 65% 53%;
+    --accent-foreground: 160 33% 3%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 43 65% 53%;
+    --radius: 0.25rem;
+  }
+
+  .dark {
+    --background: 160 33% 3%;
+    --foreground: 45 15% 90%;
+    --card: 160 15% 5%;
+    --card-foreground: 45 15% 90%;
+    --popover: 160 15% 5%;
+    --popover-foreground: 45 15% 90%;
+    --primary: 43 65% 53%;
+    --primary-foreground: 160 33% 3%;
+    --secondary: 160 43% 20%;
+    --secondary-foreground: 45 15% 90%;
+    --muted: 160 15% 15%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 43 65% 53%;
+    --accent-foreground: 160 33% 3%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 43 65% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-[#050a09] text-[#E8E6D9];
+    font-family: 'Manrope', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050a09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1B4D3E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2C6E5A;
+}
+
+/* Selection */
+::selection {
+  background: #D4AF37;
+  color: #050a09;
+}
+
+/* Gold text gradient for special headings */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(11, 20, 18, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Noise texture overlay */
+.noise-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite;
+}
+
+/* Calendar customization */
+.rdp {
+  --rdp-cell-size: 40px;
+  --rdp-accent-color: #D4AF37;
+  --rdp-background-color: #1B4D3E;
+}
+
+.rdp-day_selected {
+  background-color: #D4AF37 !important;
+  color: #050a09 !important;
+}
+
+.rdp-day:hover:not(.rdp-day_selected) {
+  background-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+@layer base {
+  [data-debug-wrapper="true"] {
+    display: contents !important;
+  }
+}
